@@ -1,9 +1,13 @@
 ![alt text](https://github.com/SLATechnologies/Sri-Bhavani-Deeksha-Privacy-Policy/blob/main/Sri_Bhavani_Deeksha_Featured_Graphic_Telugu_Clear.jpg?raw=true)
 Privacy Policy – Sri Bhavani Deeksha
 Sri_Bhavani_Deeksha_Featured_Graphic_Telugu_Clear.jpg
+
 Effective Date: 14 December 2026
+
 App Name: Sri Bhavani Deeksha (శ్రీ భవానీ దీక్ష)
+
 Developer: SLA Technologies
+
 Package Name: "com.slatechnologies.bhavanideeksha"
 
 1. Introduction
