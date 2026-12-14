@@ -1,3 +1,5 @@
+![alt text](https://github.com/SLATechnologies/Sri-Bhavani-Deeksha-Privacy-Policy/blob/main/Sri_Bhavani_Deeksha_Featured_Graphic_Telugu
+_Clear.jpg?raw=true)
 Privacy Policy – Sri Bhavani Deeksha
 
 Effective Date: 14 December 2026
